@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">app-retrofit-login</string>
+    <string name="textusuario">Usuario</string>
+    <string name="textpassword">Password</string>
+    <string name="textingresar">Ingresar</string>
+    <string name="textcerrarsesion">Cerrar Sesión</string>
+</resources>
